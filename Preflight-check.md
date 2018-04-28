@@ -20,3 +20,9 @@
 19. stop all bridges and make sure monitoring works
 20. change contract addresses and make sure monitoring works
 21. roll back local dbs on validators and make sure they don't do double spend
+22. make malicious validator's tx and make sure monitoring works on home
+23. make malicious validator's tx on foreign and make sure monitoring works
+24. spend all money on validator account and check monitoring
+25. stop gasprice oracle and make sure it falls back on static gasPrice
+
+
