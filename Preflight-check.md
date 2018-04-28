@@ -7,4 +7,16 @@
 6. cd deploy && npm install
 7. prepare .env file with correct RPC URLs, Validators eth addresses, Max, Min, Daily thresholds
 8. run node deploy.js
-9. Update https://medium.com/@poanetwork/ medium post with official contract address
+9. Update https://medium.com/poa-network/introducing-poa-bridge-and-poa20-55d8b78058ac medium post with official contract address
+10. deploy all validator's nodes using Mr. X scripts
+11. deploy monitoring
+12. run test tx from home to foreign
+13. run test tx from foreign to home
+14. increase home daily limit
+15. increase foreign daily limit
+16. add validator on home and foreign
+17. stop the bridge
+18. accidentally send POA20 to foreign address and use claimTokens to withdraw from it
+19. stop all bridges and make sure monitoring works
+20. change contract addresses and make sure monitoring works
+21. roll back local dbs on validators and make sure they don't do double spend
