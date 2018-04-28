@@ -24,5 +24,6 @@
 23. make malicious validator's tx on foreign and make sure monitoring works
 24. spend all money on validator account and check monitoring
 25. stop gasprice oracle and make sure it falls back on static gasPrice
+26. hit daily limit
 
 
