@@ -7,4 +7,4 @@
 6. cd deploy && npm install
 7. prepare .env file with correct RPC URLs, Validators eth addresses, Max, Min, Daily thresholds
 8. run node deploy.js
-9. Transfer ownership 
+9. Update https://medium.com/@poanetwork/ medium post with official contract address
