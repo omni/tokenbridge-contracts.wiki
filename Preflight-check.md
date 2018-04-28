@@ -26,5 +26,5 @@
 25. spend all money on validator account and check monitoring
 26. stop gasprice oracle and make sure it falls back on static gasPrice
 27. hit daily limit
-
+28. verify it waits for 15 blocks before sending tx
 
