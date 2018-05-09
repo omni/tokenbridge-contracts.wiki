@@ -16,23 +16,23 @@ Deployment
 
 Checks
 ----
-13. run test tx from home to foreign
-14. run test tx from foreign to home
-15. increase home daily limit
-16. increase foreign daily limit
-17. add validator on home and foreign
-18. stop the bridge operations by changing the limits, make sure that the bridge does not relay transactions
-19. accidentally send POA20 to foreign address and use claimTokens to withdraw from it
-20. stop all bridges and make sure monitoring works
-21. change contract addresses and make sure monitoring works
-22. roll back local dbs on validators and make sure they don't do double spend
-23. make malicious validator's tx and make sure monitoring works on home
-24. make malicious validator's tx on foreign and make sure monitoring works
-25. spend all money on validator account and check monitoring
-26. try to deposit more than max deposit value
-27. try to deposit less than min deposit value
-28. try to withdraw more than max withdraw value
-28. try to withdraw less than min withdraw value
-27. hit daily limit
-28. verify it waits for 8 blocks before sending tx
-29. upgrade bridge contracts to new version and make sure that balances of POA and POA20 was not changed, the bridge can still withdraw and deposit (withdraw first), rollback of dbs will not lead to double spend 
+1. run test tx from home to foreign
+2. run test tx from foreign to home
+3. increase home daily limit
+4. increase foreign daily limit
+5. add validator on home and foreign
+6. stop the bridge operations by changing the limits, make sure that the bridge does not relay transactions
+7. accidentally send POA20 to foreign address and use claimTokens to withdraw from it
+8. stop all bridges and make sure monitoring works
+9. change contract addresses and make sure monitoring works
+10. roll back local dbs on validators and make sure they don't do double spend
+11. make malicious validator's tx and make sure monitoring works on home
+12. make malicious validator's tx on foreign and make sure monitoring works
+13. spend all money on validator account and check monitoring
+14. try to deposit more than max deposit value
+15. try to deposit less than min deposit value
+16. try to withdraw more than max withdraw value
+17. try to withdraw less than min withdraw value
+18. hit daily limit
+19. verify it waits for 8 blocks before sending tx
+20. upgrade bridge contracts to new version and make sure that balances of POA and POA20 was not changed, the bridge can still withdraw and deposit (withdraw first), rollback of dbs will not lead to double spend 
