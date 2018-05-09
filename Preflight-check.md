@@ -16,7 +16,7 @@
 15. increase home daily limit
 16. increase foreign daily limit
 17. add validator on home and foreign
-18. stop the bridge
+18. stop the bridge operations by changing the limits, make sure that the bridge does not relay transactions
 19. accidentally send POA20 to foreign address and use claimTokens to withdraw from it
 20. stop all bridges and make sure monitoring works
 21. change contract addresses and make sure monitoring works
