@@ -1,3 +1,5 @@
+Deployment
+----
 1. Prepare Multisig contracts for Home and Foreign
 2. Choose number of validators (3 for example). Gather ETH public keys.
 3. Fund with POA and ETH all 3 keys. Try small amounts first. (max 1 eth, 1 poa)
@@ -11,6 +13,9 @@
 10. deploy all validator's nodes using Mr. X scripts
 11. deploy bridge UI 
 12. deploy monitoring
+
+Checks
+----
 13. run test tx from home to foreign
 14. run test tx from foreign to home
 15. increase home daily limit
