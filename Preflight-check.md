@@ -16,8 +16,6 @@ Deployment
 
 Checks
 ----
-Checks
-----
 1. do test deposit from home to foreign
 2. do test withdraw from foreign to home
 3. increase home daily limit, make sure that is able to do deposit more than old value of daily limit 
