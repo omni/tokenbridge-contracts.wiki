@@ -24,7 +24,10 @@
 23. make malicious validator's tx and make sure monitoring works on home
 24. make malicious validator's tx on foreign and make sure monitoring works
 25. spend all money on validator account and check monitoring
-26. stop gasprice oracle and make sure it falls back on static gasPrice
+26. try to deposit more than max deposit value
+27. try to deposit less than min deposit value
+28. try to withdraw more than max withdraw value
+28. try to withdraw less than min withdraw value
 27. hit daily limit
-28. verify it waits for 15 blocks before sending tx
+28. verify it waits for 8 blocks before sending tx
 29. upgrade bridge contracts to new version and make sure that balances of POA and POA20 was not changed, the bridge can still withdraw and deposit (withdraw first), rollback of dbs will not lead to double spend 
