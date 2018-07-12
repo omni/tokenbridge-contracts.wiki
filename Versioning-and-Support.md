@@ -1,5 +1,5 @@
-| Type  | Contracts  | Nodejs  | Rust  | UI  | Monitoring |
-|---|---|---|---|---|
-| Native to ERC v1  | x  |  x |  x |   x|x
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Type | Contracts | Rust | Nodejs | UI |
+|------------------|-----------------------------------------------------------------------------|----------|----------------------------|---------|
+| Native to ERC v1 | done in https://github.com/poanetwork/poa-bridge-contracts/releases/tag/1.0 | Done in  | done in | done in |
+| Native to ERC v2 | Done in Refactor_v1 branch | no | yes | no |
+| ERC to ERC | refactor_v1 | no | yes(add erc to erc branch) | no |
